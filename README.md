@@ -6,7 +6,7 @@
 * 🌏 Based in Singapore
 
 ### 📈 Projects
-* 🍉 [RFM-Based Customer Intelligence Dashboard](https://github.com/okxinle/FreshSales-Predictive-Customer-Segmentation-ROI-Tracker) 
+* 🍪 [Food Classification Model](https://github.com/okxinle/Food-Recognition-Model.git)
 
 ### 🛠 Technical Stack
 * **Programming:** Python, Java, C#, C++, SQL, JavaScript
